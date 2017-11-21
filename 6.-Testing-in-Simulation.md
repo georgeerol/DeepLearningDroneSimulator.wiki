@@ -1,0 +1,9 @@
+## Testing in Simulation
+
+1. Launch the simulator, select "Spawn People", and then click the "Follow Me" button.
+2. Run the realtime follower script
+```
+$ python follower.py model_weights.h5
+```
+
+**Note:** If you'd like to see an overlay of the detected region on each camera frame from the drone, simply pass the `--pred_viz` parameter to `follower.py`
